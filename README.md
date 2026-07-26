@@ -87,5 +87,5 @@ The interactive **Power BI Dashboard** incorporates key performance indicators (
 
 1. **Clone the Repository:**
    ```bash
-   git clone [https://github.com/your-username/customer-behavior-analysis.git](https://github.com/your-username/customer-behavior-analysis.git)
+   git clone https://github.com/Santhosh-Kumar-U/customer-behavior-analysis.git
    cd customer-behavior-analysis
